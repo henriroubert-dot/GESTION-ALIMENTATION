@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f7f3"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="À table"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"><title>À table — Gestion alimentaire</title>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">à</div><div><b>à table</b><small>MA CUISINE, BIEN GÉRÉE</small></div></div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="home"><span>⌂</span>Vue d'ensemble</button>
+      <button class="nav-item" data-page="stock"><span>▦</span>Mon stock <i id="stockCount">0</i></button>
+      <button class="nav-item" data-page="recipes"><span>♨</span>Recettes</button>
+      <button class="nav-item" data-page="planner"><span>▦</span>Planning repas</button>
+      <button class="nav-item" data-page="shopping"><span>☷</span>Liste de courses <i id="shoppingCount">0</i></button>
+      <button class="nav-item" data-page="stats"><span>◷</span>Statistiques</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="tip-card"><span>✳</span><b>Le bon réflexe</b><p>Utilise d'abord ce que tu as déjà. Moins de gaspillage, plus d'économies.</p></div><button class="nav-item" data-page="settings"><span>⚙</span>Paramètres</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-brand" data-page="home">à table</button><div class="top-date" id="todayLabel"></div><div class="top-actions"><button class="icon-btn" id="quickAdd" title="Ajouter un aliment">＋</button><div class="avatar">A</div></div></header>
+    <div class="content" id="content"></div>
+  </main>
+</div>
+<div class="mobile-nav" id="mobileNav"><button class="active" data-page="home">⌂<small>Accueil</small></button><button data-page="stock">▦<small>Stock</small></button><button data-page="recipes">♨<small>Recettes</small></button><button data-page="shopping">☷<small>Courses</small></button><button data-page="planner">▤<small>Planning</small></button></div>
+<div class="modal-backdrop" id="modalBackdrop"><section class="modal" id="modal"></section></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
